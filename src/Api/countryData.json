@@ -1,0 +1,69 @@
+[
+ 
+  {
+  "id": 1,
+  "countryName": "Pakistan",
+  "capital": "Islamabad",
+  "population": 241500000,
+  "interestingFact": "Pakistan is home to the world's second-highest mountain, K2."
+},
+  {
+    "id": 2,
+    "countryName": "Japan",
+    "capital": "Tokyo",
+    "population": 125960000,
+    "interestingFact": "Japan is made up of 6,852 islands."
+  },
+  {
+    "id": 3,
+    "countryName": "Brazil",
+    "capital": "Brasilia",
+    "population": 213993437,
+    "interestingFact": "Brazil is the largest country in South America by both area and population."
+  },
+
+   {
+    "id": 4,
+    "countryName": "United States",
+    "capital": "Washington, D.C.",
+    "population": 331893745,
+    "interestingFact": "The United States is the third-largest country by land area in the world."
+  },
+ 
+  {
+    "id": 5,
+    "countryName": "Australia",
+    "capital": "Canberra",
+    "population": 25687041,
+    "interestingFact": "Australia is the world's smallest continent and the largest island."
+  },
+  {
+    "id": 6,
+    "countryName": "Canada",
+    "capital": "Ottawa",
+    "population": 38008005,
+    "interestingFact": "Canada has the longest coastline of any country in the world."
+  },
+  {
+    "id": 7,
+    "countryName": "Germany",
+    "capital": "Berlin",
+    "population": 83166711,
+    "interestingFact": "Germany is home to the world's oldest active amusement park, the Prater in Vienna."
+  },
+  {
+    "id": 8,
+    "countryName": "South Africa",
+    "capital": "Pretoria",
+    "population": 59308690,
+    "interestingFact": "South Africa has three capitals: Pretoria, Cape Town, and Bloemfontein."
+  },
+  {
+    "id": 9,
+    "countryName": "France",
+    "capital": "Paris",
+    "population": 67407241,
+    "interestingFact": "The Eiffel Tower in Paris was once the tallest man-made structure in the world."
+  }
+
+]
